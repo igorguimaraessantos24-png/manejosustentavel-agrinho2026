@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agricultura Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>EcoAgro</h1>
+            <nav>
+                <ul>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#praticas">Práticas</a></li>
+                    <li><a href="#calculadora">Simulador</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>O Futuro da Agricultura é Sustentável</h2>
+            <p>Produzir alimentos em harmonia com a natureza, preservando o solo e a água para as próximas gerações.</p>
+            <a href="#praticas" class="btn">Conhecer Práticas</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="container section">
+        <h2>O que é Manejo Sustentável?</h2>
+        <p>É um conjunto de práticas agrícolas que visa suprir as necessidades alimentares da sociedade atual sem comprometer a capacidade das futuras gerações de suprirem as suas próprias necessidades. Envolve o equilíbrio entre viabilidade econômica, justiça social e conservação ambiental.</p>
+    </section>
+
+    <section id="praticas" class="bg-light section">
+        <div class="container">
+            <h2 class="text-center">Principais Pilares do Manejo</h2>
+            <div class="cards-grid">
+                
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1592417817098-8f3d6eb19675?w=500&auto=format&fit=crop&q=60" alt="Rotação de culturas">
+                    <div class="card-body">
+                        <h3>Rotação de Culturas</h3>
+                        <p>Alternar espécies vegetais numa mesma área ajuda a quebrar o ciclo de pragas, melhora a fertilidade do solo e evita a exaustão de nutrientes específicos.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1463123081488-729f3a1ee285?w=500&auto=format&fit=crop&q=60" alt="Irrigação gota a gota">
+                    <div class="card-body">
+                        <h3>Gestão da Água</h3>
+                        <p>Uso de técnicas como a irrigação por gotejamento e captação de água da chuva para reduzir o desperdício e proteger os recursos hídricos.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=500&auto=format&fit=crop&q=60" alt="Adubação orgânica">
+                    <div class="card-body">
+                        <h3>Adubação Orgânica</h3>
+                        <p>Substituição ou redução de fertilizantes químicos por compostagem e biofertilizantes, enriquecendo o solo com microrganismos benéficos.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="calculadora" class="container section text-center">
+        <h2>Simulador de Impacto Ecológico</h2>
+        <p>Selecione as práticas que você deseja adotar na sua propriedade fictícia e veja a pontuação de sustentabilidade aumentar!</p>
+        
+        <div class="checkbox-group">
+            <label>
+                <input type="checkbox" class="pratica-check" data-pontos="30"> Rotação de Culturas (+30 pts)
+            </label>
+            <label>
+                <input type="checkbox" class="pratica-check" data-pontos="35"> Irrigação Eficiente (+35 pts)
+            </label>
+            <label>
+                <input type="checkbox" class="pratica-check" data-pontos="35"> Uso de Adubo Orgânico (+35 pts)
+            </label>
+        </div>
+
+        <div class="resultado-box">
+            <h3>Pontuação de Sustentabilidade: <span id="pontuacao">0</span>%</h3>
+            <p id="mensagem-feedback">Comece a selecionar as práticas para ver o impacto!</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 EcoAgro - Guia de Manejo Sustentável. Imagens via Unsplash.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
